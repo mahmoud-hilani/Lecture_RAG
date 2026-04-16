@@ -1,0 +1,6 @@
+gradio==5.1.0
+chromadb
+sentence-transformers
+pypdf
+groq
+tqdm
